@@ -1,0 +1,42 @@
+:root {
+  --font-sans: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+
+  --color-white: #ffffff;
+  --color-white-muted: rgba(255, 255, 255, 0.7);
+  --color-white-translucent: rgba(255, 255, 255, 0.15);
+  
+  --gradient-sunny: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  --gradient-sunny-real: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+  --gradient-cloudy: linear-gradient(135deg, #475569 0%, #1e293b 100%);
+  --gradient-rain: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+  --gradient-snow: linear-gradient(135deg, #374151 0%, #1f2937 100%);
+  --gradient-night: linear-gradient(135deg, #090d16 0%, #020617 100%);
+  
+  --glass-bg: rgba(255, 255, 255, 0.07);
+  --glass-bg-hover: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-border-focus: rgba(255, 255, 255, 0.25);
+  --glass-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.3);
+  --glass-blur: blur(16px);
+  
+  --app-max-width: 900px;
+  
+  --transition-smooth: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+}
